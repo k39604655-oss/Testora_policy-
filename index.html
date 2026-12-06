@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — TESTORA</title>
+  <meta name="description" content="Official Privacy Policy for the TESTORA Android examination and learning platform, compliant with Google Play Console requirements." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --primary: #1d4ed8;
+      --primary-soft: #dbeafe;
+      --accent: #ea580c;
+      --border: #e2e8f0;
+      --success: #047857;
+      --success-bg: #ecfdf5;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-alt: #1e293b;
+        --text: #f8fafc;
+        --text-muted: #94a3b8;
+        --primary: #60a5fa;
+        --primary-soft: rgba(59, 130, 246, 0.16);
+        --accent: #fb923c;
+        --border: #1f2937;
+        --success: #34d399;
+        --success-bg: rgba(16, 185, 129, 0.14);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 60%, #2563eb 100%);
+      color: #ffffff;
+      padding: 48px 20px 40px;
+      text-align: center;
+    }
+
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .brand-badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.85rem, 3.5vw, 2.5rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin: 0 auto;
+      max-width: 640px;
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px 24px;
+      margin-top: 22px;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    main {
+      max-width: 860px;
+      margin: -20px auto 56px;
+      padding: 0 16px;
+    }
+
+    .toc-card,
+    section.policy-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+
+    .toc-card h2 {
+      margin-top: 0;
+      font-size: 1.05rem;
+      color: var(--primary);
+    }
+
+    .toc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 8px 18px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.94rem;
+    }
+
+    .toc-grid a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .toc-grid a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+    }
+
+    ul, ol {
+      margin: 0 0 14px;
+      padding-left: 22px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .highlight-box {
+      background-color: var(--success-bg);
+      border-left: 4px solid var(--success);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .info-box {
+      background-color: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.93rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background-color: var(--surface-alt);
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    td {
+      color: var(--text-muted);
+    }
+
+    .contact-card {
+      background-color: var(--primary-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+
+    a {
+      color: var(--primary);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 16px 40px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 600px) {
+      .toc-card,
+      section.policy-card {
+        padding: 18px 16px;
+      }
+
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+
+      thead tr {
+        display: none;
+      }
+
+      tr {
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        margin-bottom: 12px;
+        padding: 6px;
+      }
+
+      td {
+        border-bottom: none;
+        padding: 6px 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand-badge">TESTORA • Official Privacy Policy</div>
+      <h1>Privacy Policy</h1>
+      <p>
+        Realistic • Structured • Secure — Learn how TESTORA collects, uses, safeguards, and allows you to delete your personal and educational data.
+      </p>
+      <div class="meta-strip">
+        <span><strong>Effective Date:</strong> December 6, 2026</span>
+        <span><strong>Last Updated:</strong> December 6, 2026</span>
+        <span><strong>Application ID:</strong> com.aistudio.studymitra.zkpqe</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <nav class="toc-card" aria-label="Table of Contents">
+      <h2>Contents</h2>
+      <ul class="toc-grid">
+        <li><a href="#overview">1. Overview &amp; Scope</a></li>
+        <li><a href="#data-collected">2. Information We Collect</a></li>
+        <li><a href="#how-we-use">3. How We Use Information</a></li>
+        <li><a href="#permissions">4. App Permissions &amp; Device Access</a></li>
+        <li><a href="#third-party">5. Third-Party Services &amp; AI Processing</a></li>
+        <li><a href="#sharing">6. Data Sharing &amp; Access Controls</a></li>
+        <li><a href="#security">7. Data Security &amp; Local Storage</a></li>
+        <li><a href="#retention-deletion">8. Data Retention &amp; Account Deletion</a></li>
+        <li><a href="#children">9. Children’s &amp; Student Privacy</a></li>
+        <li><a href="#changes-contact">10. Policy Updates &amp; Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <section id="overview" class="policy-card">
+      <h2>1. Overview &amp; Scope</h2>
+      <p>
+        This Privacy Policy explains how <strong>TESTORA</strong> (“we”, “our”, or “the App”, Android package
+        <code>com.aistudio.studymitra.zkpqe</code>) handles personal and educational information when you use the TESTORA
+        Android application and its connected Firebase cloud services.
+      </p>
+      <p>
+        TESTORA is an educational assessment and exam-practice platform built for Students and Teachers (including NEET, JEE Main,
+        JEE Advanced, GUJCET, and custom teacher-authored tests). By creating an account or using TESTORA, you agree to the practices
+        described in this Privacy Policy.
+      </p>
+      <div class="highlight-box">
+        <strong>No Sale of Personal Data &amp; No Ad Tracking:</strong> TESTORA does <strong>not</strong> sell, rent, or trade your personal
+        information, exam scores, or academic content to advertisers, data brokers, or third parties, and does not include third-party
+        advertising SDKs.
+      </div>
+    </section>
+
+    <section id="data-collected" class="policy-card">
+      <h2>2. Information We Collect</h2>
+      <p>We collect only the minimum information required to provide authentication, exam delivery, grading, and teacher-student workflows:</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>Specific Data Collected</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Account &amp; Profile Info</strong></td>
+            <td>Full name (first name, father’s name, surname for students; display/academy name for teachers), email address, optional mobile number, selected role (Student or Teacher), target exam, preferred language, and optional profile photo.</td>
+            <td>Account creation, authentication, role-based access, and displaying your profile within your classroom connections.</td>
+          </tr>
+          <tr>
+            <td><strong>Authentication &amp; Teacher Credentials</strong></td>
+            <td>Firebase user ID (UID), Google Sign-In verified email/profile metadata (when using Google Sign-In), unique Teacher ID, and teacher-defined Student Joining Password verifier.</td>
+            <td>Verifying identity, preventing unauthorized access, and allowing students to connect to verified teachers.</td>
+          </tr>
+          <tr>
+            <td><strong>Educational &amp; Exam Activity</strong></td>
+            <td>Teacher-uploaded PDFs, extracted questions, diagrams, answer keys, test schedules, student selected answers, review flags, submission timestamps, calculated scores, and downloadable PDF result reports.</td>
+            <td>Hosting timed online exams, grading responses accurately, enforcing single-attempt rules, and generating scorecards.</td>
+          </tr>
+          <tr>
+            <td><strong>App Preferences &amp; Security State</strong></td>
+            <td>Selected UI theme, language preference, notification preference, leaderboard privacy toggle, and on-device App Lock enablement (salted local pattern hash or biometric preference).</td>
+            <td>Personalizing app experience and protecting local access to your account.</td>
+          </tr>
+          <tr>
+            <td><strong>App Integrity &amp; Diagnostics</strong></td>
+            <td>Firebase App Check attestation tokens (Google Play Integrity / reCAPTCHA) and standard Firebase network/authentication error metadata.</td>
+            <td>Protecting backend endpoints and AI OCR services from abuse, bots, and unauthorized tampering.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="how-we-use" class="policy-card">
+      <h2>3. How We Use Information</h2>
+      <ul>
+        <li><strong>Account &amp; Classroom Management:</strong> Authenticate users via Email/Password or Google Sign-In and establish active connections between students and their chosen teachers.</li>
+        <li><strong>Test Creation &amp; Delivery:</strong> Parse teacher-uploaded PDF papers into structured multiple-choice questions, preserve original language text (English, Gujarati, Hindi) and diagrams, and deliver timed tests to connected students.</li>
+        <li><strong>Automated Grading &amp; Result Release:</strong> Evaluate student answers against the teacher’s marking scheme, enforce result release schedules, and generate downloadable PDF performance reports.</li>
+        <li><strong>Reminders &amp; Alerts:</strong> Deliver local and cloud-triggered notifications for upcoming live tests and published results when notifications are enabled.</li>
+        <li><strong>Security &amp; Abuse Prevention:</strong> Enforce zero-trust database access rules, prevent duplicate exam attempts, and verify app integrity.</li>
+      </ul>
+    </section>
+
+    <section id="permissions" class="policy-card">
+      <h2>4. App Permissions &amp; Device Access</h2>
+      <p>TESTORA adheres strictly to Android’s least-privilege permission principles:</p>
+      <ul>
+        <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Required to sign in, synchronize tests and results with Cloud Firestore, detect connectivity during live exams, and run cloud OCR when needed.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code> — Optional Runtime Permission):</strong> Used solely to notify you about scheduled tests, live exam alarms, and published results.</li>
+        <li><strong>Biometric Hardware (<code>USE_BIOMETRIC</code> — Optional):</strong> Used only if you enable Biometric App Lock in <em>Privacy &amp; Security</em>. Biometric verification is handled entirely by Android’s system <code>BiometricPrompt</code> API; TESTORA <strong>never</strong> reads, collects, stores, or transmits fingerprints, face data, or biometric templates.</li>
+        <li><strong>Zero Broad Storage Permissions:</strong> TESTORA does <strong>not</strong> request <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>READ_MEDIA_IMAGES</code>, or <code>MANAGE_EXTERNAL_STORAGE</code>. Profile images are selected via the Android Photo Picker (<code>PickVisualMedia</code>), and teacher PDF papers are selected via the Android Storage Access Framework (<code>OpenDocument</code>), granting access only to the specific file you choose.</li>
+      </ul>
+    </section>
+
+    <section id="third-party" class="policy-card">
+      <h2>5. Third-Party Services &amp; AI Processing</h2>
+      <p>TESTORA relies on trusted Google infrastructure to operate reliably:</p>
+      <ul>
+        <li><strong>Google Firebase Authentication:</strong> Manages secure sign-in via Email/Password and Google Sign-In (Android Credential Manager).</li>
+        <li><strong>Google Cloud Firestore:</strong> Stores user profiles, teacher directories, test metadata, question banks, exam attempts, and results under strict security rules.</li>
+        <li><strong>Google Firebase App Check:</strong> Verifies authentic app requests using Play Integrity / reCAPTCHA.</li>
+        <li><strong>Google ML Kit (On-Device):</strong> Processes text extraction on-device for standard text-based PDFs and scripts without unnecessary external upload.</li>
+        <li><strong>Firebase AI Logic (Gemini API):</strong> When a teacher uploads a scanned or image-based PDF question paper that cannot be read cleanly via local extraction, rendered page images or text snippets are processed via Firebase AI Logic strictly to extract the questions, options, diagrams, and answer keys for that teacher’s test. Uploaded educational PDFs are not used for advertising.</li>
+      </ul>
+      <p>
+        You may also review Google’s Privacy Policy at
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.
+      </p>
+    </section>
+
+    <section id="sharing" class="policy-card">
+      <h2>6. Data Sharing &amp; Access Controls</h2>
+      <p>We restrict data visibility to only the parties necessary for the educational workflow:</p>
+      <ul>
+        <li><strong>Student-Teacher Connections:</strong> Students only receive tests from teachers they explicitly connect to using the teacher’s Teacher ID and Joining Password.</li>
+        <li><strong>Individual Results Privacy:</strong> Student profiles and individual exam attempts/results are protected by owner-scoped Firestore rules. Teachers view aggregate class statistics and scores for tests they authored.</li>
+        <li><strong>Legal Requirements:</strong> We may disclose information only if strictly required by applicable law, valid legal process, or to protect the safety and integrity of our users.</li>
+      </ul>
+    </section>
+
+    <section id="security" class="policy-card">
+      <h2>7. Data Security &amp; Local Storage</h2>
+      <ul>
+        <li><strong>Encryption in Transit &amp; at Rest:</strong> All network communication with Firebase and Google services is encrypted via HTTPS/TLS. Data stored in Cloud Firestore is encrypted at rest by Google Cloud.</li>
+        <li><strong>Zero-Trust Access Rules:</strong> Cloud Firestore Security Rules validate user ownership, role permissions, active teacher-student connections, and immutable exam result constraints on every read and write.</li>
+        <li><strong>Local Offline Caching &amp; Backup Exclusion:</strong> TESTORA caches necessary test metadata and downloaded PDFs locally on the device (via Room SQLite and app-private files) for offline resilience. Android cloud backup (<code>android:allowBackup="false"</code>) is disabled to protect sensitive local session data.</li>
+      </ul>
+    </section>
+
+    <section id="retention-deletion" class="policy-card">
+      <h2>8. Data Retention &amp; Account Deletion</h2>
+      <p>
+        We retain your account and educational records only for as long as your account remains active or as needed to provide the TESTORA service.
+      </p>
+
+      <h3>In-App Permanent Account &amp; Data Deletion</h3>
+      <p>You can permanently delete your account and all associated cloud and local data at any time directly inside the TESTORA app:</p>
+      <ol>
+        <li>Open <strong>TESTORA</strong> and sign in to your account.</li>
+        <li>Go to the <strong>Profile</strong> tab and select <strong>Profile Details</strong>.</li>
+        <li>Tap <strong>Delete Account</strong> and confirm your identity when prompted.</li>
+      </ol>
+
+      <div class="info-box">
+        <strong>What is permanently deleted:</strong>
+        <ul>
+          <li>Your Firebase Authentication account (allowing fresh re-registration if desired).</li>
+          <li>Your user profile record, teacher credentials (Teacher ID, public profile, joining password records), and teacher-student connections.</li>
+          <li>All authored tests, source PDF chunks, question banks, answer keys, aggregate statistics, exam attempts, results, notifications, and locally cached databases/PDF files on your device.</li>
+        </ul>
+      </div>
+
+      <h3>Web / Email Deletion Request</h3>
+      <p>
+        If you no longer have access to the app on your device and wish to request permanent deletion of your TESTORA account and associated data,
+        please email <a href="mailto:support@testora.app?subject=TESTORA%20Account%20Deletion%20Request">support@testora.app</a> from your
+        registered email address with the subject line <em>"TESTORA Account Deletion Request"</em>. Verified requests are processed promptly,
+        and all associated cloud records are permanently erased within 7 business days.
+      </p>
+    </section>
+
+    <section id="children" class="policy-card">
+      <h2>9. Children’s &amp; Student Privacy</h2>
+      <p>
+        TESTORA is designed for students preparing for competitive and school-level examinations (such as NEET, JEE, and GUJCET) and for
+        their teachers/educators. We do not knowingly collect unnecessary personal data from children under the age of 13 (or the applicable
+        digital consent age in your jurisdiction) without verifiable parental, guardian, or authorized school/teacher consent.
+      </p>
+      <p>
+        If a parent or guardian believes that a child has provided personal information without appropriate consent, please contact us at
+        <a href="mailto:support@testora.app">support@testora.app</a> so we can promptly review and delete the account and data.
+      </p>
+    </section>
+
+    <section id="changes-contact" class="policy-card">
+      <h2>10. Policy Updates &amp; Contact Us</h2>
+      <p>
+        We may update this Privacy Policy periodically to reflect improvements to TESTORA, new legal requirements, or changes in Google Play
+        policies. Any updates will be published on this page with an updated “Last Updated” date.
+      </p>
+      <div class="contact-card">
+        <p style="margin-bottom: 6px; color: var(--text);"><strong>Developer &amp; Privacy Contact</strong></p>
+        <p style="margin-bottom: 4px;"><strong>App Name:</strong> TESTORA</p>
+        <p style="margin-bottom: 4px;"><strong>Package Name:</strong> <code>com.aistudio.studymitra.zkpqe</code></p>
+        <p style="margin-bottom: 0;"><strong>Email:</strong> <a href="mailto:support@testora.app">support@testora.app</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 TESTORA. All rights reserved.
+  </footer>
+</body>
+</html>
